@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8.0
+scikit-image>=0.22   # only used by the tests (bundled sample photos)

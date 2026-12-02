@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <title>DIP Studio — Digital Image Processing Laboratory</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234f46e5'/%3E%3Cpath d='M8 22l5-7 4 5 3-4 4 6z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30"><rect width="32" height="32" rx="8" fill="#4f46e5"/><path d="M7 23l6-8 4 5 3-4 5 7z" fill="#fff"/><circle cx="22" cy="11" r="2.4" fill="#a5b4fc"/></svg>
+        </div>
+        <div><div class="brand-name">DIP Studio</div><div class="brand-sub">Digital Image Processing Lab</div></div>
+      </div>
+      <nav id="nav" class="nav"></nav>
+      <div class="sidebar-foot" id="sidebar-foot"></div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu"></button>
+        <h1 class="page-title" id="page-title">Home</h1>
+        <div class="top-actions" id="top-actions"></div>
+      </header>
+      <main class="page" id="page" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <input type="file" id="file-input" accept="image/png,image/jpeg,image/bmp,image/tiff,image/gif,image/webp" hidden>
+  <input type="file" id="ref-input" accept="image/png,image/jpeg,image/bmp,image/tiff,image/gif,image/webp" hidden>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div class="loader" id="loader" hidden><div class="spinner"></div><span id="loader-text">Processing…</span></div>
+  <div class="drop-overlay" id="drop-overlay" hidden>Drop image to upload</div>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
